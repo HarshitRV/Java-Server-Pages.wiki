@@ -1,6 +1,6 @@
 ### Remember the most important thing you must have installed Java JDK before installing the Tomcat.
 
-Setup 1:- So first of all you have to visit the site of Apache Tomcat:- https://tomcat.apache.org
+Step 1:- So first of all you have to visit the site of Apache Tomcat:- https://tomcat.apache.org
 
 Step 2:- After visiting the website at the left side of the page you will see the download section at there select
          the latest version of the Tomcat (in my case there is Tomcat 10) just click on the latest version.
